@@ -1,1 +1,1 @@
-# data_sciencega_kirish
+Ushbu repositoriyda data_science asoslari haqida kodlar jamlangan
